@@ -1,0 +1,194 @@
+/* ========== General Reset ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ========== Header ========== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #0a0a0a;
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-item {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #00bcd4;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* ========== Buttons ========== */
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #0097a7;
+  transform: scale(1.05);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: #0a0a0a;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #00bcd4;
+  border: 1px solid #00bcd4;
+}
+
+.btn-secondary:hover {
+  background: #00bcd4;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ========== Hero Section ========== */
+.hero-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.hero-title {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+.hero-image {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* ========== Features Section ========== */
+.features-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.section-subtitle {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.feature-item {
+  max-width: 250px;
+}
+
+.feature-title {
+  color: #00bcd4;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.feature-desc {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* ========== Footer ========== */
+.footer {
+  text-align: center;
+  background-color: #0a0a0a;
+  color: #fff;
+  padding: 20px;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+}
+
+/* ========== Responsive Design ========== */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .features-list {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
